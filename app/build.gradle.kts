@@ -17,8 +17,8 @@ android {
     defaultConfig {
         minSdk = 26
         targetSdk = 36
-        versionCode = 9
-        versionName = "1.2.3"
+        versionCode = 10
+        versionName = "1.3.0"
     }
 
     signingConfigs {
@@ -66,6 +66,7 @@ android {
         app("cuentas", "bonacuentas", "BonaCuentas", "https://guardvalker.github.io/bona-consumos/", "#1e1e2e", "portrait")
         app("gym", "bonagym", "BonaGym", "https://guardvalker.github.io/gym-app/", "#181825", "portrait")
         app("planos", "bonaplanos", "BonaPlanos", "https://guardvalker.github.io/bona-planos/", "#18222c", "any")
+        app("moto", "bonamoto", "BonaMoto", "https://guardvalker.github.io/bonamoto/", "#181825", "portrait")
         // BonaChat: cliente Matrix (fork de Element Web, repo guardvalker/bonachat) servido por el servidor propio; requiere Tailscale activo.
         app("chat", "bonachat", "BonaChat", "https://cachyos-bona.tail92d31a.ts.net/", "#11111b", "any", "100.123.171.20", debugWebView = true)
         app("hongolandia", "hongolandia", "Hongolandia", "https://guardvalker.github.io/hongolandia/", "#1c2433", "portrait")
